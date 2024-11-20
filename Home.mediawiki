@@ -1,0 +1,4 @@
+The HiFi-Rack is meant for testing playback devices, amplifiers and loudspeakers.
+
+It is made out of two symmetrical parts with inner space 50&nbsp;cm x 40&nbsp;cm.
+There is a power and signal distribution system comparable to a rack backplane.
