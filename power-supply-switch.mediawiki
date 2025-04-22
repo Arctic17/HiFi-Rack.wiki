@@ -1,0 +1,6 @@
+The triple power supply switch houses a Raspberry Pi (RPi) with a [https://www.waveshare.com/rpi-relay-board.htm triple switch hat].
+The front plate shows 3 buttons to enable each outlet independently.
+
+As the RPi in this device remains powered, it can act as a [https://github.com/fcorthay/xPL/wiki/central central station]
+for [https://en.wikipedia.org/wiki/XPL_Protocol xPL] control.
+With this, the switches can be remotely controlled.
